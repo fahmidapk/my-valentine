@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Husband ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: linear-gradient(to bottom, #fff1f2, #fde2e4);
+  color: #4a2c2a;
+  text-align: center;
+}
+
+section {
+  padding: 60px 20px;
+}
+
+h1 {
+  font-size: 2.6em;
+  color: #b23a48;
+}
+
+h2 {
+  color: #8e2f3f;
+}
+
+p {
+  font-size: 1.1em;
+  line-height: 1.8;
+  max-width: 650px;
+  margin: auto;
+}
+
+.heart {
+  font-size: 40px;
+  animation: beat 1s infinite;
+  margin: 20px 0;
+}
+
+@keyframes beat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 25px;
+  border-radius: 20px;
+  margin: 25px auto;
+  max-width: 700px;
+}
+
+.photo {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #f4c2c2;
+  margin-top: 20px;
+}
+
+button {
+  background: #b23a48;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 25px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+footer {
+  padding: 40px 20px;
+  font-size: 1.1em;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 Background Music (Malare Instrumental) -->
+<audio id="bgMusic" loop>
+  <source src="rizz.mpeg" type="audio/mpeg">
+</audio>
+
+<section>
+  <h1>Happy Valentine’s Day My Love ❤️</h1>
+  <div class="heart">❤️</div>
+
+  <!-- 📷 Couple Photo -->
+  <img src="rizz.jpeg" alt="Our Love" class="photo">
+
+  <p>
+    To the man my heart chose forever…<br>
+    Every beat of my heart whispers your name.<br>
+    This little website is my way of holding your hand from afar.
+  </p>
+
+  <!-- 🎶 Music Button -->
+  <button onclick="playMusic()">🎶 Tap to hear my heart</button>
+</section>
+
+<section class="card">
+  <h2>Our Journey 🌙</h2>
+  <p>
+    On <strong>__ 26 oct 2025 __</strong>,<br>
+    our lives were beautifully connected by Allah.<br>
+    It was not just a ceremony,<br>
+    it was the beginning of my forever with you.
+  </p>
+</section>
+
+<section class="card">
+  <h2>Long Distance Love 💫</h2>
+  <p>
+    Miles apart, but never hearts apart.<br>
+    No distance can fade what Allah has written for us.<br>
+    You live in my prayers, my thoughts, and my heart.
+  </p>
+</section>
+
+<section class="card">
+  <h2>What You Mean to Me 🤍</h2>
+  <p>
+    You are my calm in chaos,<br>
+    my smile after a long day,<br>
+    my safe place in this world.<br>
+    Loving you feels like coming home.
+  </p>
+</section>
+
+<section class="card">
+  <h2>My Promise 💍</h2>
+  <p>
+    I promise to stand with you in every season of life.<br>
+    With patience, respect, loyalty, and endless love.<br>
+    Always yours, always us.
+  </p>
+</section>
+
+<section>
+  <button onclick="alert('I love you today, tomorrow, and forever ❤️')">
+    Click Here 💝
+  </button>
+</section>
+
+<footer>
+  <p>
+    “നീ എന്റെ ദുആയാണ്, എന്റെ ലോകമാണ്.”<br><br>
+    Forever yours,<br>
+    <strong>Your Wife 💕</strong>
+  </p>
+</footer>
+
+<!-- 🎶 Music Script -->
+<script>
+const music = document.getElementById("bgMusic");
+music.volume = 0.0;
+
+function playMusic() {
+  music.play();
+  fadeInMusic();
+}
+
+function fadeInMusic() {
+  let volume = 0.0;
+  const maxVolume = 0.2; // soft volume
+  const fade = setInterval(() => {
+    if (volume < maxVolume) {
+      volume += 0.01;
+      music.volume = volume;
+    } else {
+      clearInterval(fade);
+    }
+  }, 200);
+}
+</script>
+
+</body>
+</html>
